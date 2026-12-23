@@ -1,0 +1,6 @@
+interface:
+  display_name: "原版技能实验室 · 课堂版"
+  short_description: "中文单项提示与按需组合，从对齐设计、拆任务到试玩验收和交接"
+  default_prompt: "使用 $native-lab 菜单，列出适合当前游戏的常用技能。"
+policy:
+  allow_implicit_invocation: false
